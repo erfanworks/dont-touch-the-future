@@ -11,23 +11,23 @@
 
 ## Overview
 
-DON'T TOUCH THE FUTURE is a minimalist arcade game with a twist: an echo of your past self replays your exact movements from 3 seconds ago — and touching it ends the run. Dodge obstacles, collect shards, and outrun your own history as the difficulty phases escalate.
+DON'T TOUCH THE FUTURE is a minimalist arcade game. I built it with Flutter and Flame. An echo of your past self copies your moves from 3 seconds ago. If you touch it, the run ends. You dodge obstacles, collect shards, and try to stay ahead of yourself as the game gets faster.
 
 ## Gameplay
 
-- **Future Echo mechanic** — your movement history is recorded in a ring buffer and replayed as an exact, interpolated 3-second echo that chases you
-- **Shards & scoring** — collect shards to build your score while surviving longer runs
-- **Escalating difficulty** — difficulty phases tighten spawn rates and speed as you progress
-- **Safe spawning** — a spawn manager guarantees obstacles never appear in impossible positions
-- **Persistent stats** — best score/time, games played, and shards collected are saved between sessions
-- **HUD & overlays** — in-game HUD, pause, and game-over flows
+- **Future Echo mechanic** - your movement history is recorded in a ring buffer and replayed as an exact, interpolated 3-second echo that chases you
+- **Shards and scoring** - collect shards to build your score while surviving longer runs
+- **Escalating difficulty** - difficulty phases tighten spawn rates and speed as you progress
+- **Safe spawning** - a spawn manager makes sure obstacles never appear in impossible positions
+- **Persistent stats** - best score/time, games played, and shards collected are saved between sessions
+- **HUD and overlays** - in-game HUD, pause, and game-over flows
 
 ## Engineering Highlights
 
-- **Pure-Dart game core** — `GameSession` (clock, player, echo, shards, obstacles, scoring, state) is engine-independent and unit-testable
-- **MovementHistory ring buffer** — efficient fixed-size history with interpolation for smooth echo playback
-- **Circle collisions** — lightweight, predictable collision detection suited to the minimalist art style
-- **Clean layering** — game logic separated from Flame rendering and Flutter UI overlays
+- **Pure-Dart game core** - `GameSession` (clock, player, echo, shards, obstacles, scoring, state) is engine-independent and unit-testable
+- **MovementHistory ring buffer** - efficient fixed-size history with interpolation for smooth echo playback
+- **Circle collisions** - lightweight, predictable collision detection suited to the minimalist art style
+- **Clean layering** - game logic separated from Flame rendering and Flutter UI overlays
 
 ## Tech Stack
 
@@ -65,13 +65,13 @@ flutter run
 
 ## Status
 
-Core gameplay is complete (plain visuals): echo mechanic, difficulty phases, spawning, collisions, stats persistence, and HUD/pause/game-over overlays. Visual polish is the next phase.
+The core game is done. The echo mechanic, difficulty phases, spawning, collisions, saved stats, and HUD, pause, and game-over screens all work. The visuals are plain for now. Visual polish comes next.
 
 ## License
 
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
+This project is licensed under the MIT License - see [LICENSE](LICENSE) for details.
 
 ## Developer
 
-Built by [Md. Erfan Hasnat](https://github.com/erfanworks) — Flutter Developer | iOS & Android Apps | Full-Cycle Product Dev.
+I built this game. I'm [Md. Erfan Hasnat](https://github.com/erfanworks), a Flutter developer for iOS and Android apps.
 Portfolio: https://shawon-flutter.vercel.app
